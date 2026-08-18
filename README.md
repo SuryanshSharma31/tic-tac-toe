@@ -58,3 +58,7 @@ While building this project, I practiced:
 **Suryansh Sharma**
 
 GitHub: https://github.com/SuryanshSharma31
+
+## Live Server
+
+link : https://tic-tac-toe-zeta-seven-69.vercel.app/
